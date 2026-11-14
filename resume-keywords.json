@@ -1,0 +1,1488 @@
+{
+ "name": "Resumark resume keywords by job",
+ "license": "CC BY 4.0",
+ "source": "https://resumark.xyz/resume-keywords/",
+ "dateModified": "2026-11-14",
+ "roles": [
+  {
+   "role": "software engineer",
+   "example": "https://resumark.xyz/resume-examples/software-engineer/",
+   "keywords": {
+    "Hard skills": [
+     "System design",
+     "Distributed systems",
+     "REST APIs",
+     "Microservices",
+     "Data structures and algorithms",
+     "Unit testing",
+     "CI/CD",
+     "Performance optimization",
+     "Code review",
+     "Cloud architecture"
+    ],
+    "Tools": [
+     "Python",
+     "Java",
+     "Go",
+     "TypeScript",
+     "React",
+     "SQL",
+     "PostgreSQL",
+     "AWS",
+     "Docker",
+     "Kubernetes",
+     "Git"
+    ],
+    "Soft skills": [
+     "Mentoring",
+     "Technical communication",
+     "Collaboration",
+     "Ownership"
+    ]
+   }
+  },
+  {
+   "role": "data analyst",
+   "example": "https://resumark.xyz/resume-examples/data-analyst/",
+   "keywords": {
+    "Hard skills": [
+     "Data analysis",
+     "Data cleaning",
+     "Data visualization",
+     "Statistical analysis",
+     "A/B testing",
+     "Data modeling",
+     "ETL",
+     "KPI reporting",
+     "Forecasting",
+     "Dashboard design"
+    ],
+    "Tools": [
+     "SQL",
+     "Excel",
+     "Python",
+     "pandas",
+     "R",
+     "Tableau",
+     "Power BI",
+     "Looker",
+     "Snowflake",
+     "Google Analytics"
+    ],
+    "Soft skills": [
+     "Stakeholder communication",
+     "Data storytelling",
+     "Problem solving",
+     "Attention to detail",
+     "Business acumen"
+    ]
+   }
+  },
+  {
+   "role": "product manager",
+   "example": "https://resumark.xyz/resume-examples/product-manager/",
+   "keywords": {
+    "Hard skills": [
+     "Product strategy",
+     "Product roadmap",
+     "Product discovery",
+     "User research",
+     "Prioritization",
+     "A/B testing",
+     "Go-to-market",
+     "Product requirements (PRD)",
+     "OKRs",
+     "Agile/Scrum"
+    ],
+    "Tools": [
+     "Jira",
+     "Confluence",
+     "Figma",
+     "Amplitude",
+     "Mixpanel",
+     "SQL",
+     "Productboard",
+     "Looker"
+    ],
+    "Soft skills": [
+     "Cross-functional leadership",
+     "Stakeholder management",
+     "Communication",
+     "Decision making",
+     "Customer empathy",
+     "Influence without authority",
+     "Data-driven thinking"
+    ]
+   }
+  },
+  {
+   "role": "registered nurse",
+   "example": "https://resumark.xyz/resume-examples/registered-nurse/",
+   "keywords": {
+    "Hard skills": [
+     "Patient assessment",
+     "Medication administration",
+     "IV therapy",
+     "Telemetry monitoring",
+     "Wound care",
+     "Care planning",
+     "Patient education",
+     "Discharge planning",
+     "Infection control",
+     "Triage",
+     "Charge nurse",
+     "Precepting"
+    ],
+    "Tools and certifications": [
+     "Epic",
+     "Oracle Health (Cerner)",
+     "Pyxis",
+     "Barcode medication administration",
+     "BLS",
+     "ACLS",
+     "PALS",
+     "CMSRN"
+    ],
+    "Soft skills": [
+     "Compassion",
+     "Critical thinking",
+     "Teamwork",
+     "Communication",
+     "Time management"
+    ]
+   }
+  },
+  {
+   "role": "marketing manager",
+   "example": "https://resumark.xyz/resume-examples/marketing-manager/",
+   "keywords": {
+    "Hard skills": [
+     "Campaign management",
+     "Marketing strategy",
+     "Demand generation",
+     "Paid search",
+     "Paid social",
+     "Email marketing",
+     "SEO",
+     "Content marketing",
+     "Marketing analytics",
+     "Budget management",
+     "Copywriting"
+    ],
+    "Tools": [
+     "HubSpot",
+     "Salesforce",
+     "Google Ads",
+     "Meta Ads Manager",
+     "Google Analytics 4",
+     "Klaviyo",
+     "Looker Studio",
+     "Semrush"
+    ],
+    "Soft skills": [
+     "Team leadership",
+     "Creativity",
+     "Cross-functional collaboration",
+     "Presentation skills",
+     "Agency management",
+     "Prioritization"
+    ]
+   }
+  },
+  {
+   "role": "sales representative",
+   "example": "https://resumark.xyz/resume-examples/sales-representative/",
+   "keywords": {
+    "Hard skills": [
+     "B2B sales",
+     "Prospecting",
+     "Cold calling",
+     "Lead qualification",
+     "Discovery calls",
+     "Product demos",
+     "Negotiation",
+     "Closing",
+     "Pipeline management",
+     "Sales forecasting",
+     "Account management"
+    ],
+    "Tools and methods": [
+     "Salesforce",
+     "HubSpot CRM",
+     "Outreach",
+     "Salesloft",
+     "LinkedIn Sales Navigator",
+     "Gong",
+     "ZoomInfo",
+     "MEDDIC"
+    ],
+    "Soft skills": [
+     "Relationship building",
+     "Resilience",
+     "Active listening",
+     "Persuasion",
+     "Time management",
+     "Coachability"
+    ]
+   }
+  },
+  {
+   "role": "project manager",
+   "example": "https://resumark.xyz/resume-examples/project-manager/",
+   "keywords": {
+    "Hard skills": [
+     "Project planning",
+     "Scope management",
+     "Budget management",
+     "Risk management",
+     "Schedule management",
+     "Stakeholder management",
+     "Vendor management",
+     "Change management",
+     "Resource allocation",
+     "Status reporting",
+     "Agile",
+     "Waterfall"
+    ],
+    "Tools and certifications": [
+     "PMP",
+     "Certified ScrumMaster (CSM)",
+     "Jira",
+     "Confluence",
+     "Microsoft Project",
+     "Smartsheet",
+     "Asana",
+     "Excel"
+    ],
+    "Soft skills": [
+     "Leadership",
+     "Communication",
+     "Negotiation",
+     "Problem solving",
+     "Conflict resolution"
+    ]
+   }
+  },
+  {
+   "role": "customer service representative",
+   "example": "https://resumark.xyz/resume-examples/customer-service-representative/",
+   "keywords": {
+    "Hard skills": [
+     "Customer support",
+     "Phone support",
+     "Live chat support",
+     "Email support",
+     "Complaint resolution",
+     "Escalation handling",
+     "Billing inquiries",
+     "Order processing",
+     "Data entry",
+     "Ticket management",
+     "Product knowledge"
+    ],
+    "Tools": [
+     "Zendesk",
+     "Salesforce Service Cloud",
+     "Freshdesk",
+     "Microsoft Office",
+     "CRM software",
+     "Knowledge base"
+    ],
+    "Soft skills": [
+     "Active listening",
+     "Empathy",
+     "Patience",
+     "Conflict resolution",
+     "Problem solving",
+     "Clear communication",
+     "Multitasking",
+     "Bilingual (English/Spanish)"
+    ]
+   }
+  },
+  {
+   "role": "teacher",
+   "example": "https://resumark.xyz/resume-examples/teacher/",
+   "keywords": {
+    "Hard skills": [
+     "Lesson planning",
+     "Curriculum development",
+     "Differentiated instruction",
+     "Classroom management",
+     "Formative assessment",
+     "Data-driven instruction",
+     "Small-group instruction",
+     "IEP implementation",
+     "English language learners (ELL)",
+     "Common Core standards",
+     "Social-emotional learning (SEL)",
+     "Co-teaching",
+     "Family communication"
+    ],
+    "Tools": [
+     "Google Classroom",
+     "Canvas",
+     "Seesaw",
+     "i-Ready",
+     "NWEA MAP",
+     "PBIS"
+    ],
+    "Soft skills": [
+     "Patience",
+     "Adaptability",
+     "Collaboration",
+     "Organization",
+     "Empathy",
+     "Communication"
+    ]
+   }
+  },
+  {
+   "role": "accountant",
+   "example": "https://resumark.xyz/resume-examples/accountant/",
+   "keywords": {
+    "Hard skills": [
+     "GAAP",
+     "Month-end close",
+     "Account reconciliation",
+     "Journal entries",
+     "Accruals",
+     "General ledger",
+     "Financial statements",
+     "Revenue recognition (ASC 606)",
+     "Accounts payable",
+     "Accounts receivable",
+     "Fixed assets",
+     "Audit preparation",
+     "SOX compliance",
+     "Variance analysis"
+    ],
+    "Tools": [
+     "NetSuite",
+     "SAP",
+     "QuickBooks",
+     "Oracle",
+     "Excel",
+     "BlackLine"
+    ],
+    "Soft skills": [
+     "Attention to detail",
+     "Analytical thinking",
+     "Deadline management",
+     "Integrity",
+     "Communication"
+    ]
+   }
+  },
+  {
+   "role": "business analyst",
+   "example": "https://resumark.xyz/resume-examples/business-analyst/",
+   "keywords": {
+    "Hard skills": [
+     "Requirements gathering",
+     "Process mapping",
+     "Gap analysis",
+     "User stories",
+     "Acceptance criteria",
+     "Stakeholder management",
+     "Business process improvement",
+     "Data analysis",
+     "UAT coordination",
+     "Root cause analysis"
+    ],
+    "Tools": [
+     "SQL",
+     "Excel (pivot tables, Power Query)",
+     "Jira",
+     "Confluence",
+     "Visio",
+     "Power BI",
+     "Tableau",
+     "Azure DevOps",
+     "Salesforce",
+     "SAP",
+     "BPMN"
+    ],
+    "Soft skills": [
+     "Facilitation",
+     "Written communication",
+     "Negotiation",
+     "Attention to detail"
+    ]
+   }
+  },
+  {
+   "role": "financial analyst",
+   "example": "https://resumark.xyz/resume-examples/financial-analyst/",
+   "keywords": {
+    "Hard skills": [
+     "Financial modeling",
+     "Forecasting",
+     "Budgeting",
+     "Variance analysis",
+     "P&L analysis",
+     "Cash flow analysis",
+     "Scenario analysis",
+     "Cost analysis",
+     "KPI reporting",
+     "Financial statement analysis"
+    ],
+    "Tools": [
+     "Excel (advanced)",
+     "Power Query",
+     "SQL",
+     "Power BI",
+     "Tableau",
+     "SAP",
+     "Oracle NetSuite",
+     "Anaplan",
+     "Hyperion",
+     "VBA",
+     "Bloomberg Terminal"
+    ],
+    "Soft skills": [
+     "Business partnering",
+     "Written communication",
+     "Attention to detail",
+     "Presentation"
+    ]
+   }
+  },
+  {
+   "role": "data scientist",
+   "example": "https://resumark.xyz/resume-examples/data-scientist/",
+   "keywords": {
+    "Hard skills": [
+     "Machine learning",
+     "Statistical modeling",
+     "A/B testing",
+     "Feature engineering",
+     "Model evaluation",
+     "Regression",
+     "Classification",
+     "Time series forecasting",
+     "Causal inference",
+     "Model deployment"
+    ],
+    "Tools": [
+     "Python",
+     "pandas",
+     "scikit-learn",
+     "SQL",
+     "PyTorch",
+     "XGBoost",
+     "Spark",
+     "dbt",
+     "Airflow",
+     "MLflow",
+     "AWS SageMaker",
+     "Looker"
+    ],
+    "Soft skills": [
+     "Stakeholder communication",
+     "Written communication",
+     "Business framing"
+    ]
+   }
+  },
+  {
+   "role": "QA engineer",
+   "example": "https://resumark.xyz/resume-examples/qa-engineer/",
+   "keywords": {
+    "Hard skills": [
+     "Test automation",
+     "Test planning",
+     "API testing",
+     "Regression testing",
+     "Risk-based testing",
+     "Performance testing",
+     "Test data management",
+     "Defect triage",
+     "CI/CD integration",
+     "Accessibility testing"
+    ],
+    "Tools": [
+     "Playwright",
+     "Selenium",
+     "Cypress",
+     "TypeScript",
+     "Python",
+     "Postman",
+     "REST Assured",
+     "JMeter",
+     "k6",
+     "GitHub Actions",
+     "Jira",
+     "TestRail"
+    ],
+    "Soft skills": [
+     "Bug advocacy",
+     "Cross-team collaboration",
+     "Clear writing"
+    ]
+   }
+  },
+  {
+   "role": "DevOps engineer",
+   "example": "https://resumark.xyz/resume-examples/devops-engineer/",
+   "keywords": {
+    "Hard skills": [
+     "Infrastructure as code",
+     "CI/CD",
+     "Container orchestration",
+     "Observability",
+     "Incident response",
+     "Site reliability",
+     "Cloud cost optimization",
+     "Security hardening",
+     "Release automation",
+     "Capacity planning"
+    ],
+    "Tools": [
+     "AWS",
+     "Terraform",
+     "Kubernetes",
+     "Docker",
+     "GitHub Actions",
+     "Argo CD",
+     "Prometheus",
+     "Grafana",
+     "Datadog",
+     "Linux",
+     "Python",
+     "Bash"
+    ],
+    "Soft skills": [
+     "Incident communication",
+     "Cross-team collaboration",
+     "Documentation"
+    ]
+   }
+  },
+  {
+   "role": "cyber security analyst",
+   "example": "https://resumark.xyz/resume-examples/cyber-security-analyst/",
+   "keywords": {
+    "Hard skills": [
+     "Threat detection",
+     "Incident response",
+     "SIEM tuning",
+     "Vulnerability management",
+     "Endpoint security",
+     "Cloud security",
+     "Identity and access management",
+     "Malware analysis",
+     "Risk assessment",
+     "Security awareness"
+    ],
+    "Tools": [
+     "Splunk",
+     "Microsoft Sentinel",
+     "CrowdStrike",
+     "Wireshark",
+     "Nessus",
+     "Burp Suite",
+     "Nmap",
+     "Python",
+     "PowerShell",
+     "Active Directory",
+     "Kali Linux",
+     "MITRE ATT&CK"
+    ],
+    "Soft skills": [
+     "Incident communication",
+     "Report writing",
+     "Cross-team collaboration"
+    ]
+   }
+  },
+  {
+   "role": "civil engineer",
+   "example": "https://resumark.xyz/resume-examples/civil-engineer/",
+   "keywords": {
+    "Hard skills": [
+     "Structural analysis",
+     "Site development",
+     "Stormwater design",
+     "Construction administration",
+     "Cost estimation",
+     "Code compliance",
+     "Surveying",
+     "Geotechnical analysis",
+     "Project scheduling",
+     "Quantity takeoffs"
+    ],
+    "Tools": [
+     "AutoCAD Civil 3D",
+     "Revit",
+     "HEC-RAS",
+     "SAP2000",
+     "ETABS",
+     "MicroStation",
+     "ArcGIS",
+     "Primavera P6",
+     "Bluebeam",
+     "Excel",
+     "STAAD.Pro",
+     "QGIS"
+    ],
+    "Soft skills": [
+     "Client communication",
+     "Coordination",
+     "Technical writing"
+    ]
+   }
+  },
+  {
+   "role": "mechanical engineer",
+   "example": "https://resumark.xyz/resume-examples/mechanical-engineer/",
+   "keywords": {
+    "Hard skills": [
+     "Mechanical design",
+     "GD&T",
+     "Tolerance analysis",
+     "Finite element analysis",
+     "Design for manufacturing",
+     "Test plan development",
+     "Failure analysis",
+     "Thermal analysis",
+     "Root cause analysis",
+     "BOM management"
+    ],
+    "Tools": [
+     "SolidWorks",
+     "CATIA",
+     "Creo",
+     "ANSYS",
+     "Fusion 360",
+     "AutoCAD",
+     "MATLAB",
+     "LabVIEW",
+     "Minitab",
+     "Windchill",
+     "Siemens NX",
+     "3D printing (FDM/SLA)"
+    ],
+    "Soft skills": [
+     "Cross-functional collaboration",
+     "Technical writing",
+     "Supplier communication"
+    ]
+   }
+  },
+  {
+   "role": "operations manager",
+   "example": "https://resumark.xyz/resume-examples/operations-manager/",
+   "keywords": {
+    "Hard skills": [
+     "Process improvement",
+     "Lean",
+     "Six Sigma",
+     "KPI management",
+     "Capacity planning",
+     "Inventory control",
+     "Quality management",
+     "Health and safety",
+     "Workforce scheduling",
+     "Vendor management"
+    ],
+    "Tools": [
+     "SAP",
+     "Oracle",
+     "WMS",
+     "Excel (advanced)",
+     "Power BI",
+     "Tableau",
+     "Salesforce",
+     "Asana",
+     "Jira",
+     "Blue Yonder",
+     "Manhattan WMS"
+    ],
+    "Soft skills": [
+     "Team leadership",
+     "Coaching",
+     "Cross-functional influence",
+     "Communication"
+    ]
+   }
+  },
+  {
+   "role": "HR manager",
+   "example": "https://resumark.xyz/resume-examples/human-resources-manager/",
+   "keywords": {
+    "Hard skills": [
+     "Talent acquisition",
+     "Employee relations",
+     "Performance management",
+     "Compensation and benefits",
+     "HR compliance",
+     "Onboarding",
+     "Workforce planning",
+     "Change management",
+     "Learning and development",
+     "HR analytics"
+    ],
+    "Tools": [
+     "Workday",
+     "BambooHR",
+     "Greenhouse",
+     "Lever",
+     "SuccessFactors",
+     "Excel (advanced)",
+     "Power BI",
+     "DocuSign",
+     "Slack",
+     "LinkedIn Recruiter",
+     "ATS reporting"
+    ],
+    "Soft skills": [
+     "Coaching",
+     "Conflict resolution",
+     "Communication",
+     "Stakeholder management"
+    ]
+   }
+  },
+  {
+   "role": "graphic designer",
+   "example": "https://resumark.xyz/resume-examples/graphic-designer/",
+   "keywords": {
+    "Hard skills": [
+     "Brand identity",
+     "Typography",
+     "Layout design",
+     "Print production",
+     "Art direction",
+     "Design systems",
+     "Illustration",
+     "Motion graphics",
+     "Photo retouching",
+     "Prepress"
+    ],
+    "Tools": [
+     "Adobe Illustrator",
+     "Photoshop",
+     "InDesign",
+     "Figma",
+     "After Effects",
+     "Lightroom",
+     "Acrobat",
+     "Canva",
+     "Blender",
+     "Notion",
+     "Google Workspace"
+    ],
+    "Soft skills": [
+     "Client communication",
+     "Feedback handling",
+     "Time management",
+     "Collaboration"
+    ]
+   }
+  },
+  {
+   "role": "UI/UX designer",
+   "example": "https://resumark.xyz/resume-examples/ui-ux-designer/",
+   "keywords": {
+    "Hard skills": [
+     "User research",
+     "Usability testing",
+     "Wireframing",
+     "Prototyping",
+     "Interaction design",
+     "Information architecture",
+     "Design systems",
+     "Accessibility (WCAG)",
+     "A/B testing",
+     "Journey mapping"
+    ],
+    "Tools": [
+     "Figma",
+     "FigJam",
+     "Maze",
+     "Miro",
+     "Framer",
+     "Storybook",
+     "Hotjar",
+     "Amplitude",
+     "Jira",
+     "Notion",
+     "HTML/CSS",
+     "Optimal Workshop"
+    ],
+    "Soft skills": [
+     "Stakeholder communication",
+     "Facilitation",
+     "Written rationale"
+    ]
+   }
+  },
+  {
+   "role": "digital marketing specialist",
+   "example": "https://resumark.xyz/resume-examples/digital-marketing-specialist/",
+   "keywords": {
+    "Hard skills": [
+     "Paid search",
+     "Paid social",
+     "SEO",
+     "Email marketing",
+     "Conversion rate optimization",
+     "Campaign management",
+     "Marketing analytics",
+     "Attribution",
+     "A/B testing",
+     "Lifecycle marketing"
+    ],
+    "Tools": [
+     "Google Ads",
+     "Meta Ads Manager",
+     "Google Analytics 4",
+     "Google Tag Manager",
+     "Looker Studio",
+     "HubSpot",
+     "Klaviyo",
+     "Ahrefs",
+     "Semrush",
+     "Shopify",
+     "Excel"
+    ],
+    "Soft skills": [
+     "Copywriting",
+     "Stakeholder communication",
+     "Budget ownership",
+     "Testing discipline"
+    ]
+   }
+  },
+  {
+   "role": "content writer",
+   "example": "https://resumark.xyz/resume-examples/content-writer/",
+   "keywords": {
+    "Hard skills": [
+     "Content strategy",
+     "SEO writing",
+     "Keyword research",
+     "Editing",
+     "Content briefs",
+     "Long-form writing",
+     "Copy editing",
+     "Content audits",
+     "Editorial calendars",
+     "Interviewing"
+    ],
+    "Tools": [
+     "WordPress",
+     "Surfer SEO",
+     "Ahrefs",
+     "Semrush",
+     "Google Analytics 4",
+     "Search Console",
+     "Notion",
+     "Grammarly",
+     "Google Docs",
+     "Figma",
+     "Contentful"
+    ],
+    "Soft skills": [
+     "Research",
+     "Deadline reliability",
+     "Subject-matter interviewing",
+     "Feedback handling"
+    ]
+   }
+  },
+  {
+   "role": "administrative assistant",
+   "example": "https://resumark.xyz/resume-examples/administrative-assistant/",
+   "keywords": {
+    "Hard skills": [
+     "Calendar management",
+     "Travel coordination",
+     "Records management",
+     "Expense reporting",
+     "Meeting coordination",
+     "Data entry",
+     "Document preparation",
+     "Vendor coordination",
+     "Office administration",
+     "Confidentiality"
+    ],
+    "Tools": [
+     "Microsoft 365",
+     "Outlook",
+     "Excel",
+     "Word",
+     "Teams",
+     "Google Workspace",
+     "Concur",
+     "Salesforce",
+     "Zoom",
+     "DocuSign",
+     "Asana"
+    ],
+    "Soft skills": [
+     "Discretion",
+     "Written communication",
+     "Prioritisation",
+     "Follow-through"
+    ]
+   }
+  },
+  {
+   "role": "executive assistant",
+   "example": "https://resumark.xyz/resume-examples/executive-assistant/",
+   "keywords": {
+    "Hard skills": [
+     "Executive calendar management",
+     "Board meeting coordination",
+     "Travel management",
+     "Expense management",
+     "Stakeholder liaison",
+     "Project coordination",
+     "Meeting preparation",
+     "Confidentiality",
+     "Event planning",
+     "Process improvement"
+    ],
+    "Tools": [
+     "Microsoft 365",
+     "Outlook",
+     "Excel",
+     "PowerPoint",
+     "Teams",
+     "Google Workspace",
+     "Concur",
+     "Notion",
+     "Asana",
+     "Zoom",
+     "DocuSign"
+    ],
+    "Soft skills": [
+     "Discretion",
+     "Anticipation",
+     "Written communication",
+     "Pressure management"
+    ]
+   }
+  },
+  {
+   "role": "retail sales associate",
+   "example": "https://resumark.xyz/resume-examples/retail-sales-associate/",
+   "keywords": {
+    "Hard skills": [
+     "Point of sale operation",
+     "Cash handling",
+     "Inventory replenishment",
+     "Visual merchandising",
+     "Loss prevention",
+     "Returns processing",
+     "Upselling",
+     "Store opening and closing",
+     "Stock receiving",
+     "Product knowledge"
+    ],
+    "Tools": [
+     "Square POS",
+     "Shopify POS",
+     "Lightspeed",
+     "Zebra scanner",
+     "Excel",
+     "Microsoft Teams",
+     "Google Workspace",
+     "Loyalty CRM",
+     "Payment terminals",
+     "Inventory management system",
+     "Product lookup app"
+    ],
+    "Soft skills": [
+     "Customer service",
+     "Patience",
+     "Teamwork",
+     "Conflict resolution"
+    ]
+   }
+  },
+  {
+   "role": "call center representative",
+   "example": "https://resumark.xyz/resume-examples/call-center-representative/",
+   "keywords": {
+    "Hard skills": [
+     "Inbound customer service",
+     "First-call resolution",
+     "Order processing",
+     "Complaint handling",
+     "Escalation management",
+     "CRM documentation",
+     "Billing support",
+     "Troubleshooting",
+     "Quality assurance",
+     "Adherence to schedule"
+    ],
+    "Tools": [
+     "Salesforce Service Cloud",
+     "Zendesk",
+     "Five9",
+     "Genesys",
+     "Avaya",
+     "Freshdesk",
+     "Slack",
+     "Microsoft Teams",
+     "Excel",
+     "Knowledge base tools",
+     "Talkdesk"
+    ],
+    "Soft skills": [
+     "De-escalation",
+     "Active listening",
+     "Clear communication",
+     "Patience"
+    ]
+   }
+  },
+  {
+   "role": "warehouse worker",
+   "example": "https://resumark.xyz/resume-examples/warehouse-worker/",
+   "keywords": {
+    "Hard skills": [
+     "Order picking",
+     "Packing",
+     "RF scanning",
+     "Forklift operation",
+     "Inventory counts",
+     "Loading and unloading",
+     "Shipping and receiving",
+     "Palletising",
+     "Safety compliance",
+     "Quality checks"
+    ],
+    "Tools": [
+     "RF scanner",
+     "WMS",
+     "SAP",
+     "Manhattan WMS",
+     "Pallet jack",
+     "Reach truck",
+     "Forklift",
+     "Conveyor systems",
+     "Handheld terminals",
+     "Excel",
+     "Voice picking system"
+    ],
+    "Soft skills": [
+     "Reliability",
+     "Teamwork",
+     "Safety awareness",
+     "Following instructions"
+    ]
+   }
+  },
+  {
+   "role": "delivery driver",
+   "example": "https://resumark.xyz/resume-examples/delivery-driver/",
+   "keywords": {
+    "Hard skills": [
+     "Route planning",
+     "Safe driving",
+     "Pre-trip inspection",
+     "Package handling",
+     "Customer interaction",
+     "Time management",
+     "Load securement",
+     "DOT compliance",
+     "Fuel efficiency",
+     "Vehicle maintenance checks"
+    ],
+    "Tools": [
+     "GPS navigation",
+     "Route optimisation software",
+     "Handheld scanner",
+     "ELD",
+     "Telematics",
+     "Salesforce",
+     "Excel",
+     "Delivery tracking app",
+     "Hand truck",
+     "Forklift",
+     "Fuel card system"
+    ],
+    "Soft skills": [
+     "Reliability",
+     "Punctuality",
+     "Customer service",
+     "Problem solving"
+    ]
+   }
+  },
+  {
+   "role": "medical assistant",
+   "example": "https://resumark.xyz/resume-examples/medical-assistant/",
+   "keywords": {
+    "Hard skills": [
+     "Vital signs",
+     "Venipuncture",
+     "Injections",
+     "EKG",
+     "Patient intake",
+     "EHR charting",
+     "Specimen collection",
+     "Sterilisation",
+     "Appointment scheduling",
+     "Prior authorisation",
+     "Patient portal support"
+    ],
+    "Tools": [
+     "Epic",
+     "Cerner",
+     "Athenahealth",
+     "eClinicalWorks",
+     "NextGen",
+     "Microsoft 365",
+     "Availity",
+     "CardioPerfect",
+     "Centrifuge",
+     "Autoclave"
+    ],
+    "Soft skills": [
+     "Patient communication",
+     "Bedside manner",
+     "Multitasking",
+     "Reliability"
+    ]
+   }
+  },
+  {
+   "role": "pharmacy technician",
+   "example": "https://resumark.xyz/resume-examples/pharmacy-technician/",
+   "keywords": {
+    "Hard skills": [
+     "Prescription processing",
+     "Medication dispensing",
+     "Insurance verification",
+     "Prior authorisation",
+     "Inventory management",
+     "Controlled substance handling",
+     "Sterile compounding",
+     "Patient counselling support",
+     "Claims processing",
+     "Quality assurance",
+     "Durable medical equipment"
+    ],
+    "Tools": [
+     "Epic Willow",
+     "QS/1",
+     "PioneerRx",
+     "Rx30",
+     "ScriptPro",
+     "Omnicell",
+     "Cardinal Health system",
+     "Excel",
+     "Centrifuge",
+     "Laminar flow hood"
+    ],
+    "Soft skills": [
+     "Accuracy",
+     "Patient communication",
+     "Teamwork",
+     "Attention to detail"
+    ]
+   }
+  },
+  {
+   "role": "dental hygienist",
+   "example": "https://resumark.xyz/resume-examples/dental-hygienist/",
+   "keywords": {
+    "Hard skills": [
+     "Prophylaxis",
+     "Scaling and root planing",
+     "Periodontal charting",
+     "Dental radiographs",
+     "Local anaesthesia",
+     "Sealants",
+     "Fluoride application",
+     "Patient education",
+     "Infection control",
+     "Treatment planning support",
+     "Caries risk assessment"
+    ],
+    "Tools": [
+     "Dentrix",
+     "Eaglesoft",
+     "Open Dental",
+     "Carestream imaging",
+     "Intraoral camera",
+     "Ultrasonic scaler",
+     "Digital X-ray",
+     "Autoclave",
+     "Apex locator",
+     "Microsoft 365"
+    ],
+    "Soft skills": [
+     "Chairside manner",
+     "Patient education",
+     "Time management",
+     "Teamwork"
+    ]
+   }
+  },
+  {
+   "role": "physical therapist",
+   "example": "https://resumark.xyz/resume-examples/physical-therapist/",
+   "keywords": {
+    "Hard skills": [
+     "Orthopaedic rehabilitation",
+     "Manual therapy",
+     "Therapeutic exercise",
+     "Gait training",
+     "Functional assessment",
+     "Treatment planning",
+     "Patient education",
+     "Documentation",
+     "Discharge planning",
+     "Outcome measures",
+     "Dry needling",
+     "Return-to-sport testing"
+    ],
+    "Tools": [
+     "Epic",
+     "WebPT",
+     "Clinicient",
+     "Net Health",
+     "Kinvent",
+     "AlterG treadmill",
+     "Theraband systems",
+     "Goniometer",
+     "EMG biofeedback"
+    ],
+    "Soft skills": [
+     "Patient motivation",
+     "Interdisciplinary collaboration",
+     "Communication",
+     "Empathy"
+    ]
+   }
+  },
+  {
+   "role": "electrician",
+   "example": "https://resumark.xyz/resume-examples/electrician/",
+   "keywords": {
+    "Hard skills": [
+     "Electrical installation",
+     "Conduit bending",
+     "Panel wiring",
+     "Troubleshooting",
+     "Motor controls",
+     "Three-phase systems",
+     "Blueprint reading",
+     "NEC compliance",
+     "Lockout/tagout",
+     "Fire alarm wiring",
+     "Arc flash awareness"
+    ],
+    "Tools": [
+     "Multimeter",
+     "Clamp meter",
+     "Fish tape",
+     "Hydraulic bender",
+     "Knockout punch",
+     "Power tools",
+     "Ladder and lift equipment",
+     "Hand tools",
+     "Thermal camera",
+     "Procore"
+    ],
+    "Soft skills": [
+     "Safety awareness",
+     "Jobsite communication",
+     "Reliability",
+     "Problem solving"
+    ]
+   }
+  },
+  {
+   "role": "plumber",
+   "example": "https://resumark.xyz/resume-examples/plumber/",
+   "keywords": {
+    "Hard skills": [
+     "Pipe installation",
+     "Soldering and brazing",
+     "Drain cleaning",
+     "Fixture installation",
+     "Gas piping",
+     "Water heater installation",
+     "Leak detection",
+     "Backflow prevention",
+     "Blueprint reading",
+     "Code compliance",
+     "Gas leak detection"
+    ],
+    "Tools": [
+     "Pipe wrench",
+     "Press tool",
+     "Drain snake",
+     "Camera inspection",
+     "Hydrostatic test kit",
+     "Torch kit",
+     "PEX tools",
+     "Manometer",
+     "Thermal camera",
+     "Procore"
+    ],
+    "Soft skills": [
+     "Customer communication",
+     "Reliability",
+     "Problem solving",
+     "Safety awareness"
+    ]
+   }
+  },
+  {
+   "role": "construction worker",
+   "example": "https://resumark.xyz/resume-examples/construction-worker/",
+   "keywords": {
+    "Hard skills": [
+     "Framing",
+     "Concrete work",
+     "Drywall installation",
+     "Site preparation",
+     "Blueprint reading",
+     "Material handling",
+     "Demolition",
+     "Finishing",
+     "Scaffolding",
+     "Safety compliance",
+     "Fall protection systems"
+    ],
+    "Tools": [
+     "Circular saw",
+     "Nail gun",
+     "Scissor lift",
+     "Forklift",
+     "Skid steer",
+     "Concrete mixer",
+     "Laser level",
+     "Powertools",
+     "Hand tools",
+     "Procore"
+    ],
+    "Soft skills": [
+     "Reliability",
+     "Teamwork",
+     "Physical stamina",
+     "Following instructions"
+    ]
+   }
+  },
+  {
+   "role": "security guard",
+   "example": "https://resumark.xyz/resume-examples/security-guard/",
+   "keywords": {
+    "Hard skills": [
+     "Access control",
+     "CCTV monitoring",
+     "Patrol procedures",
+     "Incident reporting",
+     "De-escalation",
+     "Emergency response",
+     "Crowd control",
+     "Visitor management",
+     "Loss prevention",
+     "First aid",
+     "Radio dispatch protocol",
+     "Emergency evacuation"
+    ],
+    "Tools": [
+     "CCTV systems",
+     "Access control software",
+     "Two-way radio",
+     "Visitor management system",
+     "Incident reporting software",
+     "Metal detector",
+     "Handheld scanner",
+     "Excel",
+     "Microsoft 365"
+    ],
+    "Soft skills": [
+     "Vigilance",
+     "Composure",
+     "Clear writing",
+     "Reliability"
+    ]
+   }
+  },
+  {
+   "role": "chef",
+   "example": "https://resumark.xyz/resume-examples/chef/",
+   "keywords": {
+    "Hard skills": [
+     "Menu development",
+     "Food cost control",
+     "Kitchen management",
+     "HACCP",
+     "Allergen management",
+     "Inventory control",
+     "Butchery",
+     "Sauce work",
+     "Plating",
+     "Scheduling",
+     "Vendor negotiation",
+     "Labour cost control"
+    ],
+    "Tools": [
+     "Combi oven",
+     "Sous vide circulator",
+     "Thermomix",
+     "Kitchen display system",
+     "Inventory software",
+     "POS reporting",
+     "Excel",
+     "Temperature probe",
+     "Vacuum sealer"
+    ],
+    "Soft skills": [
+     "Team leadership",
+     "Calm under pressure",
+     "Training",
+     "Supplier relationships"
+    ]
+   }
+  },
+  {
+   "role": "barista",
+   "example": "https://resumark.xyz/resume-examples/barista/",
+   "keywords": {
+    "Hard skills": [
+     "Espresso extraction",
+     "Milk texturing",
+     "Latte art",
+     "Manual brewing",
+     "Grinder calibration",
+     "Order accuracy",
+     "Cash handling",
+     "Opening and closing",
+     "Food safety",
+     "Inventory and ordering",
+     "Equipment descaling",
+     "Catering orders"
+    ],
+    "Tools": [
+     "La Marzocco",
+     "Victoria Arduino",
+     "Mazzer grinder",
+     "Clover brewer",
+     "Square POS",
+     "Toast POS",
+     "Scale",
+     "Refractometer",
+     "Temperature probe"
+    ],
+    "Soft skills": [
+     "Customer service",
+     "Speed under pressure",
+     "Teamwork",
+     "Cleanliness"
+    ]
+   }
+  }
+ ]
+}

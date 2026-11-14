@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: Resume keywords by job (ATS keyword dataset)
+message: If you use this dataset, please cite it as below.
+type: dataset
+authors:
+  - name: Resumark (RRDL Limited)
+url: https://resumark.xyz/resume-keywords/
+license: CC-BY-4.0
